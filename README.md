@@ -8,6 +8,16 @@ OrbitVault is a Windows desktop application for **encrypted, mirrored backups** 
 
 OrbitVault is an independent project and is not affiliated with Telegram or Discord.
 
+## Screenshots
+
+![OrbitVault Backup page showing parallel uploads to Telegram and Discord](docs/screenshots/backup.png)
+
+| Discord mirror | Telegram mirror |
+|---|---|
+| <img src="docs/screenshots/discord-packet.png" alt="OrbitVault encrypted packet stored in Discord" width="420"> | <img src="docs/screenshots/telegram-packets.png" alt="OrbitVault encrypted packets stored in Telegram" width="420"> |
+
+*The screenshots show a demo backup in progress and how its encrypted `.ovp` packets appear in Discord and Telegram.*
+
 ## What it does
 
 - **Back up files and folders** from Backup. Folders are packed into a ZIP archive before encryption.
