@@ -1,0 +1,21 @@
+# local secrets / test data
+credentials.local.txt
+*.local.*
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+build/
+dist/
+*.spec
+data/
+*.log
+.coverage
+htmlcov/
+.ruff_cache/
+*.egg-info/
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
