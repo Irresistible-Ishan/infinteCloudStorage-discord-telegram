@@ -186,7 +186,7 @@ OrbitVault accepts bot tokens, but a token only works after the bot exists and c
 | Gateway intents | Not applicable | **None required**; leave Message Content and other privileged intents off |
 | Credentials to enter | Bot username (without `@`) and BotFather token | Bot username and Developer Portal bot token |
 
-Both platforms are optional, but **at least one platform with a destination and one working bot is required**. Adding multiple bots to the same Telegram chat increases parallel upload capacity. Discord's per-channel message budget is shared, so extra Discord bots mainly add concurrency and redundancy.
+**You bring your own storage:** configure Telegram only, Discord only, or both. OrbitVault ships with no channel IDs, bot tokens, or encryption keys and uploads nothing until you add your own bots, destination channels, and key in Settings. At least one platform with your destination and one working bot is required. Adding multiple bots to the same Telegram chat increases parallel upload capacity. Discord's per-channel message budget is shared, so extra Discord bots mainly add concurrency and redundancy.
 
 Treat bot tokens like passwords. If a token is exposed, regenerate it with BotFather or reset it in the Discord Developer Portal and update Settings.
 
